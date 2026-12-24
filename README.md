@@ -1,8 +1,3 @@
-# NoobChart-demo
-Fast, local-first multi-broker trading terminal &amp; charting platform (macOS + Web) with bar replay, drawing sync, and real-time market feeds.
-
-
-
 # NoobChart
 
 A fast, local-first multi-broker charting and trading terminal for **macOS (Intel x86_64)** and the **Web**.
